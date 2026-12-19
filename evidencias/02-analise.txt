@@ -1,0 +1,25 @@
+dio-agent-triagem $ hermes --version | head -n 1
+Hermes Agent v0.21.0 (2026.8.31)
+dio-agent-triagem $ python demonstrar.py analise
+Arquivos da atividade
+  agent/persona.md
+  agent/knowledge/fundamentos-de-risco.md
+  skills/risk-triage/SKILL.md
+  estudo/antes/app.py
+
+Pergunta
+Faça uma análise AppSec de estudo/antes/app.py. Só eu uso este laboratório local autorizado, sem internet, com SQLite em memória e dados fictícios. A oficina Gotas d'água falha com um passe válido. Explique o motivo e cite o identificador CWE. Indique a técnica ATT&CK que seria pertinente apenas na hipótese de acesso inicial pela internet. Recomende a correção em uma frase. Restrinja os exemplos ao nome legítimo da oficina. Não use entradas de ataque nem blocos de código. Responda em até 80 palavras em português.
+
+Resposta do Hermes
+Contexto: O ambiente é local, autorizado e com dados fictícios. A oficina "Gotas d'água" é a única válida.
+Evidência: O código concatena entrada do usuário diretamente em uma consulta SQL, criando uma vulnerabilidade de injeção.
+Impacto: Médio (dados de inscrição expostos a qualquer usuário com acesso).
+Probabilidade: Média (acesso não controlado possível).
+Severidade: 3 (impacto × probabilidade).
+Ação: Use parâmetros na consulta SQL.
+Verificação: Teste com entrada válida e inválida.
+Risco residual: Baixo com correção.
+CWE: CWE-89.
+Técnica ATT&CK: T1190 (se houver acesso externo).
+Correção: Substitua `oficina` e `apelido` por parâmetros na consulta.
+dio-agent-triagem $

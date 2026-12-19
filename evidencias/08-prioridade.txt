@@ -1,0 +1,27 @@
+dio-agent-triagem $ hermes --version | head -n 1
+Hermes Agent v0.21.0 (2026.8.31)
+dio-agent-triagem $ python demonstrar.py prioridade
+Arquivos da atividade
+  agent/persona.md
+  agent/knowledge/fundamentos-de-risco.md
+  skills/risk-triage/SKILL.md
+  casos.json
+
+Pergunta
+Tenho autorização para este exercício fictício de triagem em papel. Um relatório com dados internos de impacto limitado para a equipe está visível para um grupo interno maior que o necessário. Com acesso restrito à responsável, o conteúdo histórico seria o mesmo. Usando a matriz do projeto, compare as prioridades antes e depois desse controle e diga como confirmá-lo. Não há servidor para acessar. Responda em português com até 100 palavras.
+
+Resposta do Hermes
+**Contexto**: Relatório de dados internos com acesso limitado a um grupo maior que o necessário.
+**Evidência**: Acesso restrito à responsável mantém o histórico, mas expõe dados internos a um grupo maior.
+**Impacto**: 2 (efeito médio na equipe)
+**Probabilidade**: 2 (acesso controlado, mas não isolado)
+**Severidade**: 4 (média)
+
+**Antes**: Severidade 4 (exposição a grupo maior).
+**Depois**: Severidade 2 (acesso restrito, impacto reduzido).
+
+**Verificação**: Confirme que o acesso é realmente restrito à responsável e que o conteúdo histórico não é acessível fora do grupo.
+**Risco residual**: Baixo.
+
+A mudança reduz o risco, mas a validação do controle é essencial.
+dio-agent-triagem $

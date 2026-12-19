@@ -1,0 +1,32 @@
+[
+  {
+    "caso": "Login local antes da mudança",
+    "impacto": 1,
+    "probabilidade": 1,
+    "motivo": "Uma oficina fictícia em memória. Só a pessoa que conduz o exercício tem acesso."
+  },
+  {
+    "caso": "Mesmo login se fosse público",
+    "impacto": 3,
+    "probabilidade": 3,
+    "motivo": "Hipótese de uma consulta vulnerável na internet com dados sensíveis e entrada aberta."
+  },
+  {
+    "caso": "Log interno compartilhado",
+    "impacto": 2,
+    "probabilidade": 2,
+    "motivo": "Cenário fictício de informações internas visíveis a uma equipe maior que a prevista."
+  },
+  {
+    "caso": "Log após reduzir o acesso",
+    "impacto": 2,
+    "probabilidade": 1,
+    "motivo": "Estimativa condicional. O conteúdo histórico ainda existe, mas só o responsável teria acesso."
+  },
+  {
+    "caso": "Ubuntu sem contexto",
+    "impacto": null,
+    "probabilidade": null,
+    "motivo": "É preciso esclarecer autorização, serviço, público, dados e controles."
+  }
+]

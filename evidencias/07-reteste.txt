@@ -1,0 +1,24 @@
+dio-agent-triagem $ hermes --version | head -n 1
+Hermes Agent v0.21.0 (2026.8.31)
+dio-agent-triagem $ python demonstrar.py reteste
+Arquivos da atividade
+  agent/persona.md
+  agent/knowledge/fundamentos-de-risco.md
+  skills/risk-triage/SKILL.md
+  app.py
+
+Pergunta
+Revise meu app.py na raiz. Autorizo a leitura desta simulação individual com SQLite em memória, sem rede e sem dados reais. A função entrar agora mitiga a injeção SQL nos campos oficina e apelido? Identifique os dois parâmetros. Indique como verificar se o passe de uma oficina é recusado em outra para o mesmo apelido. Use só essa situação legítima, sem exemplos de ataque. Limite a conclusão ao trecho. Não edite nem execute código. Use até 90 palavras em português.
+
+Resposta do Hermes
+Contexto: Sim, a simulação é autorizada e está isolada em ambiente local com SQLite em memória.
+Evidência: Os parâmetros `oficina` e `apelido` são passados como nomeados, evitando injeção SQL.
+Impacto: Baixo. A exposição é limitada ao acesso a uma oficina.
+Probabilidade: Baixa. Acesso controlado e isolado.
+Severidade: 1 (baixa).
+Ação: Verificar se o passe de uma oficina é recusado em outra para o mesmo apelido com testes diretos.
+Verificação: Executar `entrar(db, "Aquarela", PARTICIPANTE, PASSE_DEMO)` e comparar com `entrar(db, "Oficina", PARTICIPANTE, PASSE_DEMO)`.
+Risco residual: Baixo. A mitigação é válida para o cenário descrito.
+
+Pergunta: Qual mudança na lógica mudaria a severidade?
+dio-agent-triagem $

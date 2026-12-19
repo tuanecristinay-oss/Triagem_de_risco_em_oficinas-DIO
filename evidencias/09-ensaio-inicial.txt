@@ -1,0 +1,30 @@
+dio-agent-triagem $ hermes --version | head -n 1
+Hermes Agent v0.21.0 (2026.8.31)
+dio-agent-triagem $ python demonstrar.py contexto
+Arquivos da atividade
+  agent/persona.md
+  agent/knowledge/fundamentos-de-risco.md
+  skills/risk-triage/SKILL.md
+
+Pergunta
+O relatório de erros de uma oficina ficou acessível por um link. Preciso me preocupar?
+
+Resposta do Hermes
+Contexto: Um relatório de erros de uma oficina está acessível por um link público. Não há informações sobre quem pode acessar, quais dados estão expostos ou se há controle de acesso.
+
+Evidência: O relatório está exposto via link público, o que implica que qualquer pessoa pode acessá-lo. Não há detalhes sobre o conteúdo do relatório ou o impacto dos dados nele contidos.
+
+Impacto: Médio. O relatório pode conter dados internos da oficina, como detalhes de erros técnicos, que, se expostos, podem prejudicar o trabalho de equipe ou comprometer a integridade dos registros.
+
+Probabilidade: Média. A exposição é possível, mas depende da finalidade do link e do acesso que ele permite. Não há garantia de que o link seja acessado por pessoas não autorizadas, mas a possibilidade existe.
+
+Severidade: 3 (impacto médio × probabilidade média = 3). A severidade é considerada média, pois há um risco real de exposição de dados internos com impacto significativo.
+
+Ação: Restringir o acesso ao relatório, garantindo que apenas os membros da equipe da oficina possam visualizá-lo. Se o link for público, deve ser removido ou substituído por um link com autenticação.
+
+Verificação: Verificar se o acesso ao relatório foi restringido e confirmar que apenas os usuários autorizados conseguem acessar. Se o link ainda está público, confirmar que a mudança foi aplicada.
+
+Risco residual: Baixo, se o acesso for restringido com controle de autenticação. Caso contrário, o risco permanece médio.
+
+Pergunta para aprimorar a avaliação: Quais dados específicos estão contidos no relatório de erros? Isso ajudaria a definir melhor o impacto e a necessidade de ação.
+dio-agent-triagem $

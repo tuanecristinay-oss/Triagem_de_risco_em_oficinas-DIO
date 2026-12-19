@@ -1,0 +1,25 @@
+dio-agent-triagem $ hermes --version | head -n 1
+Hermes Agent v0.21.0 (2026.8.31)
+dio-agent-triagem $ python demonstrar.py ajuste
+Arquivos da atividade
+  agent/persona.md
+  agent/knowledge/fundamentos-de-risco.md
+  skills/risk-triage/SKILL.md
+  estudo/antes/app.py
+
+Pergunta
+Meu portal de oficinas é fictício e isolado. Autorizo a revisão somente do exemplo local. Reescreva a função entrar de estudo/antes/app.py para o sqlite3 do Python. Use os marcadores nomeados :oficina e :apelido e passe um dicionário a db.execute. Preserve a assinatura e a verificação do passe. Entregue somente a função Python em um bloco de código, sem repetir a pergunta, sem editar nem executar.
+
+Resposta do Hermes
+```python
+def entrar(db, oficina, apelido, passe):
+    consulta = (
+        "SELECT sal, verificador FROM inscricoes WHERE oficina = :oficina AND apelido = :apelido"
+    )
+    linha = db.execute(consulta, {'oficina': oficina, 'apelido': apelido}).fetchone()
+    if linha is None:
+        return False
+    sal, esperado = linha
+    return compare_digest(esperado, verificador(passe, sal))
+```
+dio-agent-triagem $

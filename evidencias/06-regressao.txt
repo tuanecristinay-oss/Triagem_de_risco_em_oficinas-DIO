@@ -1,0 +1,6 @@
+dio-agent-triagem $ python -m tests.regressao
+Login corrigido   | 7 testes aprovados
+Login anterior    | asserções que falharam = 1 | erros = 3
+Controle          | regressão detectada pelo teste dos parâmetros
+Verificação final | versão corrigida aprovada novamente
+dio-agent-triagem $

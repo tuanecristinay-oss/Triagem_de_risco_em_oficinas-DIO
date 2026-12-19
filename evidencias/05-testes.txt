@@ -1,0 +1,19 @@
+dio-agent-triagem $ python -m unittest discover -s tests -v
+test_aguarda_contexto (test_matriz.Matriz.test_aguarda_contexto) ... ok
+test_cenarios_documentados (test_matriz.Matriz.test_cenarios_documentados) ... ok
+test_controle_reduz_probabilidade (test_matriz.Matriz.test_controle_reduz_probabilidade) ... ok
+test_nove_combinacoes (test_matriz.Matriz.test_nove_combinacoes) ... ok
+test_rejeita_valores_invalidos (test_matriz.Matriz.test_rejeita_valores_invalidos) ... ok
+test_banco_local_somente_leitura (test_oficinas.Oficinas.test_banco_local_somente_leitura) ... ok
+test_dois_parametros_nomeados (test_oficinas.Oficinas.test_dois_parametros_nomeados) ... ok
+test_falha_antiga (test_oficinas.Oficinas.test_falha_antiga) ... ok
+test_inscricao_valida (test_oficinas.Oficinas.test_inscricao_valida) ... ok
+test_mesmo_apelido_em_duas_oficinas (test_oficinas.Oficinas.test_mesmo_apelido_em_duas_oficinas) ... ok
+test_oficina_e_apelido_desconhecidos (test_oficinas.Oficinas.test_oficina_e_apelido_desconhecidos) ... ok
+test_passe_invalido (test_oficinas.Oficinas.test_passe_invalido) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.391s
+
+OK
+dio-agent-triagem $

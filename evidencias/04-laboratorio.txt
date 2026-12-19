@@ -1,0 +1,22 @@
+dio-agent-triagem $ python --version
+Python 3.12.16
+dio-agent-triagem $ python app.py
+Gotas d'água → acesso permitido
+Aquarela → acesso negado
+dio-agent-triagem $ python -m estudo.comparar
+Oficina selecionada | Gotas d'água
+Antes    | erro SQL ao buscar a inscrição legítima
+Depois   | Inscrição correta       permitido
+Depois   | Outra oficina           negado
+Depois   | Passe errado            negado
+Depois   | Apelido ausente         negado
+dio-agent-triagem $ python matriz.py
+Triagem | cenários didáticos
+Situação                        Impacto   Prob.   Pontos   Severidade
+Login local antes da mudança    1         1       1        baixa
+Mesmo login se fosse público    3         3       9        alta
+Log interno compartilhado       2         2       4        média
+Log após reduzir o acesso       2         1       2        baixa
+Ubuntu sem contexto             ?         ?       -        pendente
+Uma interrogação indica que a entrevista precisa continuar.
+dio-agent-triagem $

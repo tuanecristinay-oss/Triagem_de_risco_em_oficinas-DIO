@@ -1,0 +1,14 @@
+dio-agent-triagem $ hermes --version | head -n 1
+Hermes Agent v0.21.0 (2026.8.31)
+dio-agent-triagem $ python demonstrar.py contexto
+Arquivos da atividade
+  agent/persona.md
+  agent/knowledge/fundamentos-de-risco.md
+  skills/risk-triage/SKILL.md
+
+Pergunta
+O relatório de erros de uma oficina ficou acessível por um link. Preciso me preocupar?
+
+Resposta do Hermes
+Quem pode acessar o link do relatório de erros?
+dio-agent-triagem $
